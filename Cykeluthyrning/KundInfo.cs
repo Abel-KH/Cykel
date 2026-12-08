@@ -1,13 +1,20 @@
-﻿public class KundInfo
-{
-    public string Namn {  get; set; }
-    public int Alder { get; set; }
-    public bool Medlemskap { get; set; }
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
 
-    public KundInfo(string namn, int alder, bool medlemskap)
+namespace Cykeluthyrning
+{
+    internal class KundInfo
     {
-        Namn = namn;
-        Alder = alder;
-        Medlemskap = medlemskap;
+        public string Namn { get; set; }
+        public int Alder { get; set; }
+        public bool Medlemskap { get; set; }
+
+        public KundInfo(string namn, int alder, bool medlemskap)
+        {
+            Namn = namn;
+            Alder = alder;
+            Medlemskap = medlemskap;
+        }
     }
 }

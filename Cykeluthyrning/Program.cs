@@ -1,4 +1,8 @@
-﻿bool korKod = true;
+﻿
+using Cykeluthyrning;
+
+HyraHantering hantering = new HyraHantering();
+bool korKod = true;
 while(korKod)
 {
     Console.WriteLine("\n=== Kajens Cykeluthyrning ===");
@@ -10,19 +14,23 @@ while(korKod)
     switch(val)
     {
         case "1":
-            //Visa fordon
+            hantering.VisaFordon();
             break;
         case "2":
             //Registrera kund
+            hantering.RegistreraKund();
             break;
         case "3":
             //Hyr ut
+            hantering.HyrUt();
             break;
         case "4":
             //Lämna tillbaka
+            hantering.LamnaTillbaka();
             break;
         case "5":
             //Ladda
+            hantering.LaddaElcykel();
             break;
         case "6":
             korKod = false;

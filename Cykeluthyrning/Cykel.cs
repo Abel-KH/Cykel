@@ -1,4 +1,12 @@
-﻿public class Cykel : Fordon
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Cykeluthyrning
 {
-    public Cykel(int nummer) : base(nummer, 40m) { }
+    internal class Cykel : Fordon
+    {
+        public Cykel(int nummer) : base(nummer, 40m) { }
+    }
 }
+
